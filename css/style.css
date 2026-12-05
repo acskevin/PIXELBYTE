@@ -1,0 +1,1166 @@
+/* Brand Colors */
+:root{
+    --primary: #8B5CF6;
+    --secondary: #22D3EE;
+    --background: #0A0A0F;
+    --surface: #171321;
+    --text-primary: #F5F5F5;
+    --text-secondary: #A1A1AA;
+}
+
+/* Global Styles */
+*{
+    box-sizing: border-box;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+body{
+    margin: 0;
+    background-color: var(--background);
+    color: var(--text-primary);
+    font-family: 'Inter', sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6{
+    font-family: 'Space Grotesk', sans-serif;
+    font-weight: 700;
+}
+
+p{
+    color: var(--text-secondary);
+}
+
+a{
+    text-decoration: none;
+}
+
+img{
+    max-width: 100%;
+    height: auto;
+}
+
+::selection{
+    background-color: var(--primary);
+    color: white;
+}
+
+/* Navigation Bar */
+.navbar{
+    background-color: var(--background);
+    border-bottom: 1px solid rgba(139, 92, 246, 0.25);
+    padding: 10px 0;
+}
+
+.navbar-brand img{
+    width: 110px;
+    height: auto;
+}
+
+.navbar-nav{
+    gap: 20px;
+}
+
+.navbar .nav-link{
+    color: var(--text-secondary);
+    font-size: 15px;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.navbar .nav-link:hover{
+    color: var(--secondary);
+}
+
+.navbar .nav-link.active{
+    color: var(--primary);
+}
+
+.navbar-toggler{
+    border: 1px solid var(--primary);
+}
+
+/* Hero Carousel */
+#hero{
+    position:relative;
+}
+
+#hero .carousel-item{
+    position:relative;
+    height: 650px;
+}
+
+/* Game Images */
+.hero-image{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+/* Dark Gradient */
+.hero-overlay{
+    position:absolute;
+    inset: 0;
+
+    background: linear-gradient(
+        90deg,
+        rgba(10, 10, 15, 0.95),
+        rgba(10, 10, 15, 0.65),
+        rgba(10, 10, 15, 0.10)
+    );
+}
+
+/* Hero Text */
+.hero-content{
+    position: absolute;
+    top: 50%;
+    left: 12%;
+    right: 12%;
+
+    transform: translateY(-50%);
+    max-width: 650px;
+}
+
+/* Game Genre */
+.game-genre{
+    color: var(--secondary);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+/* Game Title */
+.hero-content h1,
+.hero-content .game-title{
+    font-size: clamp(36px, 5vw, 75px);
+    font-weight: 700;
+    color: var(--text-primary);
+    margin: 15px 0;
+}
+
+/* Game Slogan */
+.hero-content h2:not(.game-title),
+.hero-content h3{
+    font-size: 22px;
+    color: var(--text-primary);
+    margin-bottom: 20px;
+}
+
+/* Game Description */
+.hero-content p{
+    font-size: 17px;
+    line-height: 1.7;
+    color: #D4D4D8;
+    max-width: 500px;
+    margin-bottom: 30px;
+}
+
+/* Explore Game Button */
+.btn-game{
+    background-color: var(--primary);
+    color: white;
+    padding: 12px 25px;
+    border: 2px solid var(--primary);
+    border-radius: 6px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.btn-game:hover{
+    background-color: var(--secondary);
+    border-color: var(--secondary);
+    color: var(--background);
+}
+
+/* Carousel Indicators */
+.carousel-indicators button{
+    background-color: var(--secondary) !important;
+}
+
+/* Carousel Controls */
+.carousel-control-prev, .carousel-control-next{
+    width: 7%;
+}
+
+/* Hero Carousel - Mobile */
+@media (max-width: 767px){
+    #hero .carousel-item{
+        height: 600px;
+    }
+    
+    .hero-content{
+        left: 10%;
+        right: 10%;
+        text-align: center;
+    }
+
+    .hero-overlay{
+        background: rgba(10, 10, 15, 0.55);
+    }
+
+    .game-genre{
+        font-size: 11px;
+        letter-spacing: 2px;
+    }
+
+    .hero-content h2:not(.game-title),
+    .hero-content h3{
+        font-size: 19px;
+    }
+
+    .hero-content p{
+        font-size: 15px;
+        line-height: 1.6;
+    }
+
+    .btn-game{
+        padding: 10px 20px;
+        font-size: 14px;
+    }
+
+    .hero-content p{
+        margin-left: auto;
+        margin-right: auto;
+    }
+}
+
+/* General Section Styles */
+.section-padding{
+    padding: 90px 0;
+}
+
+.section-label{
+    color: var(--secondary);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.section-title{
+    font-size: clamp(30px, 4vw, 48px);
+    line-height: 1.2;
+    margin: 15px 0 25px;
+}
+
+.accent-text{
+    color: var(--primary);
+}
+
+/* Who We Are */
+#studio{
+    background-color: var(--background);
+}
+
+.studio-description{
+    font-size: 17px;
+    line-height: 1.8;
+    max-width: 650px;
+    margin-bottom: 20px;
+}
+
+.studio-visual{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: radial-gradient(
+        circle,
+        rgba(139, 92, 246, 0.18),
+        transparent 70%
+    );
+}
+
+.studio-logo{
+    width: 380px;
+    max-width: 85%;
+    height: auto;
+
+    filter: drop-shadow(0 0 20px rgba(139, 92, 246, 0.25));
+}
+
+/* Who We Are - Mobile */
+@media (max-width: 767px){
+    .section-padding{
+        padding: 60px 0;
+    }
+    
+    #studio{
+        text-align: center;
+    }
+    .studio-description{
+        font-size: 15px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .studio-logo{
+        width: 250px;
+    }
+}
+
+/* Featured Games */
+#featured-games{
+    background-color: var(--surface);
+}
+
+.section-description{
+    max-width: 650px;
+    margin: 0 auto;
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+/* Game Cards */
+.game-card{
+    background-color: var(--background);
+    color: var(--text-primary);
+
+    border: 1px solid rgba(139, 92, 246, 0.20);
+    border-radius: 12px;
+    overflow: hidden;
+
+    transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.game-card:hover{
+    transform: translateY(-8px);
+    border-color: var(--primary);
+
+    box-shadow: 0 10px 30px
+                rgba(139, 92, 246, 0.15);
+}
+
+/* Card Images */
+.game-card-image{
+    position: relative;
+    overflow: hidden;
+}
+
+.game-card .card-img-top{
+    width: 100%;
+    height: 230px;
+
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.game-card:hover .card-img-top{
+    transform: scale(1.05);
+}
+
+/* Development Status */
+.game-status{
+    position: absolute;
+    top: 15px;
+    right: 15px;
+
+    background-color: rgba(10, 10, 15, 0.82);
+    color: var(--secondary);
+
+    border: 1px solid var(--secondary);
+    border-radius:4px;
+    
+    padding: 6px 10px;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+/* Card Content */
+.game-card .card-body{
+    padding: 25px;
+
+    display: flex;
+    flex-direction: column;
+}
+
+.game-card .game-genre{
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.game-card .card-title{
+    font-size: 25px;
+    color: var(--text-primary);
+    margin: 12px 0;
+}
+
+.game-card .card-text{
+    color: var(--text-secondary);
+    font-size: 15px;
+    line-height: 1.7;
+
+    margin-bottom: 25px;
+}
+
+/* Learn More Link */
+.game-link{
+    color: var(--secondary);
+    font-weight: 600;
+    font-size: 15px;
+
+    margin-top: auto;
+
+    transition: color 0.3s ease;
+}
+
+.game-link:hover{
+    color: var(--primary);
+}
+
+/* Featured Games - Mobile */
+@media (max-width: 767px){
+    .section-description{
+        font-size: 15px;
+    }
+    
+    .game-card .card-img-top{
+        height: 200px;
+    }
+
+    .game-card .card-body{
+        padding: 20px;
+    }
+
+    .game-card .card-title{
+        font-size: 23px;
+    }
+}
+
+/* What We Do */
+#features{
+    background-color: var(--background);
+}
+
+.feature-box{
+    background-color: var(--surface);
+    border: 1px solid rgba(139, 92, 246, 0.15);
+    border-radius: 12px;
+    padding: 30px;
+
+    transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Feature Hover */
+.feature-box:hover{
+    transform: translateY(-5px);
+    border-color: var(--primary);
+
+    box-shadow: 0 8px 25px
+                rgba(139, 92, 246, 0.12);
+}
+
+/* Feature Icons */
+.feature-icon{
+    width: 65px;
+    height: 65px;
+
+    display:flex;
+    justify-content: center;
+    align-items: center;
+
+    background-color: rgba(139, 92, 246, 0.12);
+    border-radius: 12px;
+
+    color: var(--secondary);
+    font-size: 30px;
+
+    margin-bottom: 25px;
+
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.feature-box:hover .feature-icon{
+    background-color: var(--primary);
+    color: white;
+}
+
+/* Feature Title */
+.feature-box h3{
+    font-size: 23px;
+    margin-bottom: 15px;
+}
+
+/* Feature Description */
+.feature-box p{
+    font-size: 15px;
+    line-height: 1.7;
+    color: var(--text-secondary);
+    margin-bottom: 0;
+}
+
+/* What We Do - Mobile */
+@media (max-width: 767px){
+    .feature-box{
+        padding: 25px;
+        text-align:center;
+    }
+
+    .feature-icon{
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .feature-box h3{
+        font-size: 21px;
+    }
+}
+
+/* Media Gallery */
+#gallery-preview{
+    background-color: var(--surface);
+}
+
+/* Gallery Items */
+.gallery-item{
+    position: relative;
+    display: block;
+    height: 260px;
+
+    overflow: hidden;
+    border-radius: 12px;
+    border: 1px solid rgba(139, 92, 246, 0.20);
+
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Gallery Images */
+.gallery-item img{
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+/* Gallery Overlay */
+.gallery-overlay{
+    position: absolute;
+    inset: 0;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+
+    padding: 25px;
+
+    background: linear-gradient(transparent, rgba(10, 10, 15, 0.30), rgba(10, 10, 15, 0.95));
+}
+
+/* Game Name */
+.gallery-overlay span{
+    color: var(--secondary);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+
+    margin-bottom: 8px;
+}
+
+/* Image Title */
+.gallery-overlay h3{
+    color: var(--text-primary);
+    font-size: 22px;
+    margin-bottom: 0;
+}
+
+/* Fullscreen Icon */
+.gallery-overlay i{
+    position: absolute;
+    top: 20px;
+    right: 20px;
+
+    color: white;
+    font-size: 20px;
+
+    opacity: 0;
+
+    transition: opacity 0.3s ease;
+}
+
+/* Hover Effects */
+.gallery-item:hover, .gallery-item:focus-visible{
+    border-color: var(--primary);
+    box-shadow: 0 8px 25px rgba(139, 92, 246, 0.20);
+}
+
+.gallery-item:hover img{
+    transform: scale(1.08);
+}
+
+.gallery-item:hover .gallery-overlay i, .gallery-item:focus-visible .gallery-overlay i{
+    opacity: 1;
+}
+
+/* Media Gallery - Mobile */
+@media (max-width: 767px){
+    .gallery-item{
+        height: 230px;
+    }
+
+    .gallery-overlay{
+        padding: 20px;
+    }
+
+    .gallery-overlay h3{
+        font-size: 20px;
+    }
+
+    .gallery-overlay i{
+        opacity: 1;
+    }
+}
+
+/* Call to Action */
+#collaboration{
+    background: linear-gradient(135deg, var(--background), rgba(139, 92, 246, 0.12), rgba(34, 211, 238, 0.08), var(--background));
+
+    border-top: 1px solid rgba(139, 92, 246, 0.15);
+    border-bottom: 1px solid rgba(139, 92, 246, 0.15);
+}
+
+#collaboration .section-description{
+    max-width: 700px;
+}
+
+/* CTA Buttons */
+.cta-buttons{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+/* Outline Button */
+.btn-outline-game{
+    background-color: transparent;
+    color: var(--secondary);
+    border: 2px solid var(--secondary);
+    border-radius: 6px;
+    padding: 12px 25px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.btn-outline-game:hover{
+    background-color: var(--secondary);
+    color: var(--background);
+    border-color: var(--secondary);
+}
+
+/* Call to Action - Mobile */
+@media (max-width: 767px){
+    .cta-buttons{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .cta-buttons .btn{
+        width: 100%;
+        max-width: 260px;
+        font-size: 14px;
+    }
+}
+
+/*Footer */
+.site-footer{
+    background-color: var(--background);
+    padding: 60px 0 25px;
+
+    border-top: 1px solid rgba(139, 92, 246, 0.20);
+}
+
+/*Footer Logo*/
+.footer-logo{
+    width: 140px;
+    height: auto;
+    margin-bottom: 15px;
+}
+
+.footer-description{
+    font-size: 14px;
+    line-height: 1.7;
+    max-width: 300px;
+}
+
+/* Footer Headings*/
+.site-footer h3{
+    font-size: 18px;
+    margin-bottom: 20px;
+    color: var(--text-primary);
+}
+
+/*Footer Navigation */
+.footer-links{
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-links li{
+    font-size: 14px;
+    margin-bottom: 12px;
+    color: var(--text-secondary);
+    overflow-wrap: anywhere;
+}
+
+.footer-links a:hover{
+    color: var(--secondary);
+}
+
+.footer-links i{
+    color: var(--secondary);
+    margin-right: 8px;
+}
+
+.footer-links a {
+    color: var(--text-secondary);
+    transition: color 0.3s ease;
+}
+
+/* Social Media Icons */
+.social-links{
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-top: 25px;
+}
+
+.social-links a{
+    width: 40px;
+    height: 40px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-color: var(--surface);
+    color: var(--secondary);
+
+    border: 1px solid rgba(139, 92, 246, 0.20);
+    border-radius: 8px;
+    
+    font-size: 18px;
+
+    transition: background-color 0.3s ease, color 0.3s ease, transform 0.3s ease;
+}
+
+.social-links a:hover{
+    background-color: var(--primary);
+    color: white;
+    transform: translateY(-4px);
+}
+
+/* Footer Bottom */
+.footer-bottom{
+    border-top: 1px solid rgba(139, 92, 246, 0.20);
+    margin-top: 40px;
+    padding-top: 25px;
+    text-align:center;
+}
+
+.footer-bottom p{
+    font-size: 13px;
+    margin-bottom: 8px;
+}
+
+.footer-bottom a{
+    font-size: 13px;
+    color: var(--secondary);
+}
+
+.footer-bottom a:hover{
+    color: var(--primary);
+}
+
+/* Footer - Mobile */
+@media (max-width: 767px){
+    .site-footer{
+        padding: 40px 0 20px;
+        text-align: center;
+    }
+
+    .footer-logo{
+        width: 120px;
+    }
+
+    .footer-description{
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .site-footer h3{
+        font-size: 16px;
+    }
+
+    .social-links{
+        justify-content: center;
+    }
+
+    .footer-bottom{
+        margin-top: 30px;
+    }
+}
+
+/* Page Header */
+.page-header{
+    padding: 80px 0;
+
+    background: linear-gradient(135deg, var(--surface), var(--background));
+    border-bottom: 1px solid rgba(139, 92, 246, 0.20);
+}
+
+.page-title{
+    font-size: clamp(32px, 5vw, 60px);
+    margin: 15px 0 25px;
+}
+
+/* Game Details */
+.game-section{
+    background-color: var(--background);
+}
+
+.game-section-alt{
+    background-color: var(--surface);
+}
+
+.game-detail-image{
+    width: 100%;
+    height: 400px;
+
+    object-fit: cover;
+
+    border-radius: 12px;
+    border: 1px solid rgba(139, 92, 246, 0.25);
+}
+
+.game-description{
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.game-feature-title{
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.game-feature-list{
+    list-style: none;
+    padding: 0;
+    margin-bottom: 25px;
+}
+
+.game-feature-list li{
+    color: var(--text-secondary);
+    margin-bottom: 10px;
+}
+
+.game-feature-list i{
+    color: var(--secondary);
+    margin-right: 10px;
+}
+
+/* Development Status & Platform */
+.game-meta{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.game-meta span{
+    background-color: rgba(139, 92, 246, 0.12);
+    color: var(--secondary);
+
+    border: 1px solid rgba(139, 92, 246, 0.25);
+    border-radius: 6px;
+
+    padding: 8px 12px;
+    font-size: 13px;
+}
+
+.game-meta i{
+    margin-right: 6px;
+}
+
+/* Page Header - Mobile */
+@media (max-width: 767px){
+    .page-header{
+        padding: 50px 0;
+    }
+
+    .game-detail-image{
+        height: 230px;
+    }
+
+    .game-description{
+        font-size: 15px;
+    }
+
+    .game-section .section-title{
+        font-size: 30px;
+    }
+}
+
+/* About Us */
+#our-story{
+    background-color: var(--surface);
+}
+
+#our-values{
+    background-color: var(--background);
+}
+
+/* Gallery Page */
+.gallery-section{
+    background-color: var(--background);
+}
+
+.gallery-section-alt{
+    background-color: var(--surface);
+}
+
+.gallery-button{
+    width: 100%;
+    padding: 0;
+    cursor: pointer;
+    text-align: left;
+    border: 1px solid rgba(139, 92, 246, 0.25);
+}
+
+.gallery-section .gallery-item{
+    height: 350px;
+}
+
+/* Image Modal */
+.modal-content{
+    background-color: var(--surface);
+    border: 1px solid rgba(139, 92, 246, 0.25);
+}
+
+.modal-header{
+    border-bottom: 1px solid rgba(139, 92, 246, 0.25);
+}
+
+.modal-title{
+    color: var(--text-primary);
+}
+
+#modalImage{
+    max-height: 75vh;
+    object-fit: contain;
+}
+
+/* Gallery - Mobile */
+@media (max-width: 767px){
+    .gallery-section .gallery-item{
+        height: 230px;
+    }
+}
+
+/* Contact Page */
+
+#contact-section{
+    background-color: var(--background);
+}
+
+/* Contact Information */
+.contact-item{
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    margin-top: 30px;
+}
+
+.contact-icon{
+    width: 55px;
+    height: 55px;
+    flex-shrink: 0;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-color: rgba(139, 92, 246, 0.12);
+    color: var(--secondary);
+
+    font-size: 24px;
+    border-radius: 10px;
+}
+
+.contact-item h3{
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+
+.contact-item p{
+    font-size: 15px;
+    margin-bottom: 0;
+    overflow-wrap: anywhere;
+}
+
+/* Contact Form */
+.contact-form-box{
+    background-color: var(--surface);
+
+    padding: 35px;
+
+    border: 1px solid rgba(139, 92, 246, 0.20);
+    border-radius: 12px;
+}
+
+.contact-form-box h2{
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.contact-form-box .form-label{
+    color: var(--text-primary);
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.contact-form-box .form-control, .contact-form-box .form-select{
+    background-color: var(--background);
+    color: var(--text-primary);
+
+    border: 1px solid rgba(139, 92, 246, 0.25);
+    border-radius: 6px;
+
+    padding: 12px;
+    font-size: 15px;
+
+    color-scheme: dark;
+}
+
+.contact-form-box .form-control:focus, .contact-form-box .form-select:focus{
+    background-color: var(--background);
+    color: var(--text-primary);
+
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(139, 92, 246, 0.15);
+}
+
+.contact-form-box textarea{
+    resize: vertical;
+}
+
+.form-note{
+    font-size: 13px;
+    color: var(--text-secondary);
+    text-align: center;
+}
+
+.contact-form-box .btn i{
+    margin-right: 6px;
+}
+
+/*Contact - Mobile */
+@media (max-width: 767px){
+    .contact-form-box{
+        padding: 25px 20px;
+    }
+
+    .contact-form-box h2{
+        font-size: 24px;
+    }
+
+    .contact-icon{
+        width: 50px;
+        height: 50px;
+        font-size: 22px;
+    }
+}
+
+/*Image Credits*/
+#image-credits{
+    background-color: var(--surface);
+}
+
+.credit-box{
+    background-color: var(--background);
+    padding: 25px;
+
+    border: 1px solid rgba(139, 92, 246, 0.20);
+    border-radius: 12px;
+}
+
+.credit-box h3{
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+.credit-links{
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.credit-links li{
+    margin-bottom: 15px;
+}
+
+.credit-links li:last-child{
+    margin-bottom: 0;
+}
+
+.credit-links a{
+    color: var(--text-secondary);
+    font-size: 14px;
+    transition: color 0.3s ease;
+}
+
+.credit-links a:hover{
+    color: var(--secondary);
+}
+
+.credit-links i{
+    color: var(--secondary);
+    font-size: 12px;
+    margin-left: 6px;
+}
+
+.credit-info{
+    max-width: 750px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.credit-info p{
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.credit-info a{
+    color: var(--primary);
+}
+
+/* Image Credits - Mobile */
+@media (max-width: 767px){
+    .credit-box{
+        text-align: center;
+        padding: 20px;
+    }
+
+    .credit-box h3{
+        font-size: 20px;
+    }
+}
+
+.gallery-overlay span.gallery-caption{
+    font-family: 'Space Grotesk', sans-serif;
+    color: var(--text-primary);
+    font-size: 22px;
+    font-weight: 700;
+    letter-spacing: normal;
+    margin-bottom: 0;
+}
+
+@media (max-width: 767px){
+    .gallery-overlay span.gallery-caption{
+        font-size: 20px;
+    }
+}

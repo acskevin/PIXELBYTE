@@ -1,0 +1,718 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="PIXELBYTE is an independent game development studio creating immersive worlds and interactive digital experiences.">
+
+    <title>PIXELBYTE | Game Development Studio</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/webp" href="assets/logo/logo.webp">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!--Navigation Bar-->
+    <nav class="navbar navbar-expand-lg" data-bs-theme="dark">
+        <div class="container">
+
+            <!--Brand Logo-->
+            <a class="navbar-brand" href="index.html">
+                <img src="assets/logo/logo.webp" alt="PIXELBYTE Logo">
+            </a>
+
+            <!--Hamburger Menu-->
+            <button class="navbar-toggler" type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#navbarMenu"
+                    aria-controls="navbarMenu"
+                    aria-expanded="false"
+                    aria-label="Toggle navigation">
+
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!--Navigation Links-->
+            <div class="collapse navbar-collapse" id="navbarMenu">
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html" aria-current="page">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="games.html">Our Games</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About Us</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="gallery.html">Gallery</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+    
+    <main>
+    <!--Main Content-->
+    <!--Hero Carousel-->
+    <section id="hero">
+        <div id="gameCarousel" class="carousel slide carousel-fade"
+        data-bs-ride="carousel" data-bs-interval="6000">
+        
+        <!--Carousel Indicators-->
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#gameCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Neon Echo"></button>
+            <button type="button" data-bs-target="#gameCarousel" data-bs-slide-to="1" aria-label="Ashen Realms"></button>
+            <button type="button" data-bs-target="#gameCarousel" data-bs-slide-to="2" aria-label="Beyond Orbit"></button>
+        </div>
+
+        <!--Carousel Slides-->
+        <div class="carousel-inner">
+
+            <!--Slide 1 - Neon Echo -->
+            <div class="carousel-item active">
+
+                <img src="assets/images/games/neon-echo.webp" class="hero-image" alt="Futuristic city with a giant humanoid figure" fetchpriority="high">
+                
+                <div class="hero-overlay"></div>
+                
+                <div class="hero-content">
+                    
+                    <span class="game-genre">SCI-FI ACTION RPG</span>
+
+                    <h1>NEON ECHO</h1>
+                    
+                    <h2>The future has a darker side.</h2>
+
+                    <p>
+                        Enter a world where humanity and technology collide.
+                        Uncover the secrets of a futuristic metropolis and
+                        decide what the future will become!
+                    </p>
+
+                    <a href="games.html#neon-echo" class="btn btn-game">
+                        <i class="bi bi-controller"></i>
+                        Explore Game
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!--Slide 2 - Ashen Realms-->
+            <div class="carousel-item">
+
+                <img src="assets/images/games/ashen-realms.webp" class="hero-image" alt="Mysterious medieval castle surrounded by fog and ravens" loading="lazy">
+                
+                <div class="hero-overlay"></div>
+                
+                <div class="hero-content">
+                    
+                    <span class="game-genre">DARK FANTASY RPG</span>
+                    
+                    <h2 class="game-title">ASHEN REALMS</h2>
+
+                    <h3>Every kingdom has its shadows!</h3>
+
+                    <p>
+                        Journey through forgotten kingdoms, discover ancient
+                        mysteries and confront the darkness that threatens
+                        to consume the realm.
+                    </p>
+
+                    <a href="games.html#ashen-realms" class="btn btn-game">
+                        <i class="bi bi-controller"></i>
+                        Explore Game
+                    </a>
+
+                </div>
+
+        </div>
+
+        <!--Slide 3 - Beyond Orbit -->
+        <div class="carousel-item">
+            <img src="assets/images/games/beyond-orbit.webp" class="hero-image" alt="Spaceship exploring a system of volcanic planets" fetchpriority="low">
+            
+            <div class="hero-overlay"></div>
+            
+            <div class="hero-content">
+                
+                <span class="game-genre">SPACE EXPLORATION</span>
+                
+                <h2 class="game-title">BEYOND ORBIT</h2>
+                
+                <h3>Discovery begins where the known ends!</h3>
+                
+                <p>
+                    Venture beyond familiar galaxies, explore uncharted
+                    planets and discover what lies hidden in the
+                    vastness of space.
+                </p>
+
+                <a href="games.html#beyond-orbit" class="btn btn-game">
+                    <i class="bi bi-controller"></i>
+                    Explore Game
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+    
+    <!-- Previous Slide -->
+    <button class="carousel-control-prev" type="button" data-bs-target="#gameCarousel" data-bs-slide="prev">
+
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+
+        <span class="visually-hidden">Previous</span>
+
+    </button>
+
+    <!-- Next Slide -->
+    <button class="carousel-control-next" type="button" data-bs-target="#gameCarousel" data-bs-slide="next">
+
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+
+        <span class="visually-hidden">Next</span>
+
+    </button>
+        </div>
+    </section>
+
+    <!-- Who We Are -->
+     <section id="studio" class="section-padding">
+        <div class="container">
+            <div class="row align-items-center g-5">
+
+                <!-- Studio Introduction -->
+                 <div class="col-12 col-lg-7">
+                    <span class="section-label">WHO WE ARE</span>
+
+                    <h2 class="section-title">
+                        Building Worlds.
+                        <br>
+                        Creating <span class="accent-text">Experiences</span>
+                    </h2>
+
+                    <p class="studio-description">
+                        PIXELBYTE is an independent game development studio
+                        where creativity meets technology. We bring imaginary
+                        worlds to life through innovative gameplay, immersive
+                        environments and interactive storytelling.
+                    </p>
+
+                    <p class="studio-description">
+                        From futuristic cities to forgotten kingdoms and
+                        unexplored galaxies, our mission is to create games
+                        that inspire curiosity, challenge imagination and
+                        bring players together.
+                    </p>
+
+                    <a href="about.html" class="btn btn-game">
+                        Discover Our Studio
+                        <i class="bi bi-arrow-right"></i>
+                    </a>
+
+                 </div>
+
+                 <!--Studio Logo-->
+                 <div class="col-12 col-lg-5">
+                    <div class="studio-visual">
+                        <img src="assets/logo/logo.webp" alt="PIXELBYTE game development studio mascot" class="studio-logo" loading="lazy">
+                    </div>
+                 </div>
+
+            </div>
+
+        </div>
+
+     </section>
+
+     <!--Featured Games-->
+     <section id="featured-games" class="section-padding">
+        <div class="container">
+
+            <!--Section Header-->
+            <div class="text-center mb-5">
+                <span class="section-label">OUR GAMES</span>
+
+                <h2 class="section-title">
+                    Explore Our <span class="accent-text">Worlds.</span>
+                </h2>
+
+                <p class="section-description">
+                    Three different universes. Endless possibilities.
+                    Discover the worlds we are bringing to life.
+                </p>
+
+            </div>
+
+            <div class="row g-4">
+
+                <!--Neon Echo -->
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card game-card h-100">
+                        <div class="game-card-image">
+                            <img src="assets/images/games/neon-echo.webp" class="card-img-top" alt="Neon Echo futuristic city" loading="lazy">
+
+                            <span class="game-status">IN DEVELOPMENT</span>
+
+                        </div>
+
+                        <div class="card-body">
+                            <span class="game-genre">SCI-FI ACTION RPG</span>
+
+                            <h3 class="card-title">NEON ECHO</h3>
+
+                            <p class="card-text">
+                                Navigate a futuristic society where technology
+                                challenges the meaning of humanity.
+                                Your decisions will shape the world around you.
+                            </p>
+
+                            <a href="games.html#neon-echo" class="game-link"> Discover Neon Echo 
+                                <i class="bi bi-arrow-right"></i>
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!--Ashen Realms-->
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card game-card h-100">
+                        <div class="game-card-image">
+                            <img src="assets/images/games/ashen-realms.webp" class="card-img-top" alt="Ashen Realms mysterious fantasy kingdom" loading="lazy">
+
+                            <span class="game-status">IN DEVELOPMENT</span>
+
+                        </div>
+
+                        <div class="card-body">
+                            <span class="game-genre">DARK FANTASY RPG</span>
+
+                            <h3 class="card-title">ASHEN REALMS</h3>
+
+                            <p class="card-text">
+                                Explore a forgotten kingdom shaped by ancient
+                                legends, powerful forces and dangerous secrets
+                                waiting to be uncovered.
+                            </p>
+
+                            <a href="games.html#ashen-realms" class="game-link"> Discover Ashen Realms 
+                                <i class="bi bi-arrow-right"></i>
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!--Beyond Orbit-->
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card game-card h-100">
+                        <div class="game-card-image">
+                            <img src="assets/images/games/beyond-orbit.webp" class="card-img-top" alt="Beyond Orbit alien planets and spaceship" loading="lazy">
+
+                            <span class="game-status">PROTOTYPE</span>
+
+                        </div>
+
+                        <div class="card-body">
+                            <span class="game-genre">SPACE EXPLORATION</span>
+
+                            <h3 class="card-title">BEYOND ORBIT</h3>
+
+                            <p class="card-text">
+                                Travel beyond the boundaries of known space,
+                                discover distant planets and uncover the
+                                mysteries of an unexplored universe.
+                            </p>
+
+                            <a href="games.html#beyond-orbit" class="game-link"> Discover Beyond Orbit 
+                                <i class="bi bi-arrow-right"></i>
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!--View All Games-->
+            <div class="text-center mt-5">
+                <a href="games.html" class="btn btn-game">
+                    View All Games
+                    <i class="bi bi-arrow-right"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+     </section>
+
+     <!-- What We Do-->
+      <section id="features" class="section-padding">
+        <div class="container">
+
+            <!--Section Header-->
+            <div class="text-center mb-5">
+                <span class="section-label">WHAT WE DO</span>
+
+                <h2 class="section-title">
+                    Where Creativity Meets <span class="accent-text">Technology.</span>
+                </h2>
+
+                <p>
+                    From the first idea to the final experience,
+                    we combine artistic vision and technical expertise
+                    to bring digital worlds to life.
+                </p>
+        </div>
+
+        <div class="row g-4">
+            <!-- Game Development -->
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="feature-box h-100">
+                    <div class="feature-icon">
+                        <i class="bi bi-controller"></i>
+                    </div>
+                    <h3>Game Development</h3>
+                    <p>
+                        We develop immersive games that combine
+                        engaging mechanics, responsive controls
+                        and memorable player experiences.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Game Design -->
+             <div class="col-12 col-md-6 col-lg-4">
+                    <div class="feature-box h-100">
+                        <div class="feature-icon">
+                        <i class="bi bi-palette"></i>
+                    </div>
+                    <h3>Game Design</h3>
+                    <p>
+                        We design meaningful gameplay systems,
+                        unique challenges and mechanics that
+                        encourage exploration and creativity.
+                    </p>
+                </div>
+            </div>
+
+            <!-- 3D Art & Environments-->
+             <div class="col-12 col-md-6 col-lg-4">
+                <div class="feature-box h-100">
+                    <div class="feature-icon">
+                        <i class="bi bi-box"></i>
+                    </div>
+                    <h3>3D Art &amp; Environments</h3>
+                    <p>
+                        We build atmospheric environments,
+                        distinctive characters and detailed
+                        worlds with their own visual identity.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Interactive Storytelling -->
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="feature-box h-100">
+                    <div class="feature-icon">
+                        <i class="bi bi-book"></i>
+                    </div>
+                    <h3>Interactive Storytelling</h3>
+                    <p>
+                        We craft stories that evolve through
+                        player decisions, creating personal
+                        journeys and meaningful discoveries.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Game Prototyping -->
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="feature-box h-100">
+                    <div class="feature-icon">
+                        <i class="bi bi-code-slash"></i>
+                    </div>
+                    <h3>Game Prototyping</h3>
+                    <p>
+                        We experiment with new ideas, test
+                        gameplay mechanics and transform
+                        creative concepts into playable prototypes.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Virtual Reality -->
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="feature-box h-100">
+                    <div class="feature-icon">
+                        <i class="bi bi-headset-vr"></i>
+                    </div>
+                    <h3>Virtual Reality</h3>
+                    <p>
+                        We explore immersive technologies
+                        that connect players with digital worlds
+                        beyond the traditional screen.
+                    </p>
+                </div>
+            </div>
+        </div>
+        </div>
+      </section>
+
+     <!--Media Gallery-->
+     <section id="gallery-preview" class="section-padding">
+        <div class="container">
+
+            <!--Section Header-->
+            <div class="text-center mb-5">
+                <span class="section-label">BEHIND THE WORLDS</span>
+
+                <h2 class="section-title">
+                    A Glimpse Into Our
+                <span class="accent-text">Universes.</span>
+                </h2>
+
+                <p class="section-description">
+                    Discover the visual inspiration behind our games,
+                    from forgotten kingdoms to distant galaxies
+                    and extraordinary futuristic environments.
+                </p>
+            </div>
+
+            <div class="row g-4">
+
+                <!--Neon Echo - Image 1 -->
+                <div class="col-12 col-md-6 col-lg-4">
+                    <a href="gallery.html#neon-echo-gallery"
+                        class="gallery-item">
+                        <img src="assets/images/gallery/neon-echo-01.webp" alt="Futuristic metropolis surrounded by mountains" loading="lazy">
+                        <div class="gallery-overlay">
+                            <span>NEON ECHO</span>
+                            <h3>The Forgotten Metropolis</h3>
+                            <i class="bi bi-arrows-fullscreen"></i>
+                        </div>
+                    </a>
+                    </div>
+
+                <!-- Neon Echo - Image 2 -->
+                <div class="col-12 col-md-6 col-lg-4">
+                    <a href="gallery.html#neon-echo-gallery"
+                        class="gallery-item">
+                        <img src="assets/images/gallery/neon-echo-02.webp" alt="Surreal futuristic city with mirrored architecture" loading="lazy">
+                        <div class="gallery-overlay">
+                            <span>NEON ECHO</span>
+                            <h3>Parallel Dimensions</h3>
+                            <i class="bi bi-arrows-fullscreen"></i>
+                        </div>
+                    </a>
+                </div>
+                
+                <!-- Ashen Realms - Image 1 -->
+                <div class="col-12 col-md-6 col-lg-4">
+                    <a href="gallery.html#ashen-realms-gallery"
+                        class="gallery-item">
+                        <img src="assets/images/gallery/ashen-realms-01.webp" alt="Mysterious kingdom in a frozen mountain landscape" loading="lazy">
+                        <div class="gallery-overlay">
+                            <span>ASHEN REALMS</span>
+                            <h3>The Frozen Kingdom</h3>
+                            <i class="bi bi-arrows-fullscreen"></i>
+                        </div>
+                    </a>
+            </div>
+
+                <!-- Ashen Realms - Image 2 -->
+                <div class="col-12 col-md-6 col-lg-4">
+                    <a href="gallery.html#ashen-realms-gallery"
+                        class="gallery-item">
+                        <img src="assets/images/gallery/ashen-realms-02.webp" alt="Ancient ruins surrounded by mysterious fog" loading="lazy">
+                        <div class="gallery-overlay">
+                            <span>ASHEN REALMS</span>
+                            <h3>The Ancient Ruins</h3>
+                            <i class="bi bi-arrows-fullscreen"></i>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- Beyond Orbit - Image 1 -->
+                <div class="col-12 col-md-6 col-lg-4">
+                    <a href="gallery.html#beyond-orbit-gallery"
+                        class="gallery-item">
+                        <img src="assets/images/gallery/beyond-orbit-01.webp" alt="Spaceship travelling through a distant planetary system" loading="lazy">
+                        <div class="gallery-overlay">
+                            <span>BEYOND ORBIT</span>
+                            <h3>The Lost Expedition</h3>
+                            <i class="bi bi-arrows-fullscreen"></i>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- Beyond Orbit - Image 2 -->
+                <div class="col-12 col-md-6 col-lg-4">
+                    <a href="gallery.html#beyond-orbit-gallery"
+                        class="gallery-item">
+                        <img src="assets/images/gallery/beyond-orbit-02.webp" alt="Futuristic spacecraft flying above Earth" loading="lazy">
+                        <div class="gallery-overlay">
+                            <span>BEYOND ORBIT</span>
+                            <h3>Beyond the Horizon</h3>
+                            <i class="bi bi-arrows-fullscreen"></i>
+                        </div>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Gallery Button -->
+            <div class="text-center mt-5">
+                <a href="gallery.html" class="btn btn-game">
+                    Explore Full Gallery
+                    <i class="bi bi-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+     <section id="collaboration" class="section-padding">
+        <div class="container text-center">
+            <span class="section-label">LET'S BUILD TOGETHER</span>
+            <h2 class="section-title">
+                Great Ideas.
+                <span class="accent-text">Unlimited Possibilities.</span>
+            </h2>
+            <p class="section-description">
+                Every great game begins with an idea.
+                Whether you are a developer, artist, publisher
+                or creative partner, let's turn imagination
+                into something extraordinary.
+            </p>
+
+            <div class="cta-buttons mt-4">
+                <a href="contact.html" class="btn btn-game">
+                    <i class="bi bi-envelope"></i>
+                    Get in Touch
+                </a>
+                <a href="about.html" class="btn btn-outline-game">
+                    Learn About Us
+                    <i class="bi bi-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+     </section>
+
+    </main>
+    <!--Footer-->
+     <footer class="site-footer">
+        <div class="container">
+            <div class="row g-4">
+
+                <!--Studio Information-->
+                <div class="col-12 col-md-6 col-lg-4">
+                    <a href="index.html">
+                        <img src="assets/logo/logo.webp" alt="PIXELBYTE Logo" class="footer-logo" loading="lazy">
+                    </a>
+                    <p class="footer-description">
+                        An independent game development studio
+                        bringing imaginary worlds to life through
+                        creativity, technology and storytelling.
+                    </p>
+                </div>
+
+                <!--Navigation-->
+                <div class="col-6 col-md-3 col-lg-2">
+                    <h3>Explore</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="games.html">Our Games</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <!--Our Games-->
+                <div class="col-6 col-md-3 col-lg-3">
+                    <h3>Our Games</h3>
+                    <ul class="footer-links">
+                        <li><a href="games.html#neon-echo">Neon Echo</a></li>
+                        <li><a href="games.html#ashen-realms">Ashen Realms</a></li>
+                        <li><a href="games.html#beyond-orbit">Beyond Orbit</a></li>
+                    </ul>
+                </div>
+                <!--Contact & Social Media-->
+                <div class="col-12 col-md-6 col-lg-3">
+                    <h3>Connect With Us</h3>
+                    <ul class="footer-links">
+                        <li><i class="bi bi-envelope"></i> hello@pixelbyte.com</li>
+                        <li><i class="bi bi-geo-alt"></i>Romania</li>
+                    </ul>
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                            <i class="bi bi-instagram"></i>
+                        </a>
+                        <a href="https://discord.com/" target="_blank" rel="noopener noreferrer" aria-label="Discord">
+                            <i class="bi bi-discord"></i>
+                        </a>
+                        <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" aria-label="YouTube">
+                            <i class="bi bi-youtube"></i>
+                        </a>
+                        <a href="https://store.steampowered.com/" target="_blank" rel="noopener noreferrer" aria-label="Steam">
+                            <i class="bi bi-steam"></i>
+                        </a>
+                    </div>
+            </div>
+        </div>
+
+        <!--Footer Bottom-->
+        <div class="footer-bottom">
+            <p>&copy; 2026 PIXELBYTE Game Development Studio.</p>
+            <p>Fictional studio created for an academic web design project.</p>
+            <a href="gallery.html#image-credits">
+                Image Credits
+            </a>
+        </div>
+        </div>
+     </footer>
+    <!--Bootstrap JavaScript-->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+
+    <!--Custom JavaScript-->
+    <script src="js/script.js"></script>
+</body>
+
+</html>
